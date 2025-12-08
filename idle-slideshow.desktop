@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Idle-slideshow
+Comment=Display photos from user Pictures directory when idle
+Exec=swayidle timeout 30 'imv-wayland -f -s full -t 10 $HOME/Pictures/*' resume 'killall imv-wayland'
+Terminal=false
+Type=Application

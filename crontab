@@ -1,0 +1,5 @@
+30 5  *  *  *   killall firefox; XDG_RUNTIME_DIR=/run/user/1000 WAYLAND_DISPLAY="wayland-0" firefox --kiosk "http://openhab.local.lan/habpanel/index.html#/view/test" &
+00 5  *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
+00 1  *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
+30 6  *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
+30 9  *  *  6,7 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
