@@ -1,5 +1,38 @@
-30 5  *  *  *   killall firefox; XDG_RUNTIME_DIR=/run/user/1000 WAYLAND_DISPLAY="wayland-0" firefox --kiosk "http://openhab.local.lan/habpanel/index.html#/view/test" &
-00 5  *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
-00 1  *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
-30 6  *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
-30 9  *  *  6,7 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
+  GNU nano 8.4                                                                                                                  /tmp/crontab.qrAEAF/crontab                                                                                                                            
+# Edit this file to introduce tasks to be run by cron.
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name command to be executed
+ 00 */2  *  *  *   /usr/local/bin/kiosk.sh
+ 00 5  *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
+ 00 1  *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
+ 30 6  *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
+ 30 9  *  *  6,7 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on

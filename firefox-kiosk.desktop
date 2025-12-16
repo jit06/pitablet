@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=Firefox kiosk
-Comment=launch Firefox in kiosk mode with habpanel
-Exec=firefox --kiosk "http://openhab.local.lan/habpanel/index.html#/view/test"
+Comment=launch Firefox in kiosk mode with habpanel as well as photo gallery on idle
+Exec=/usr/local/bin/kiosk.sh
 Terminal=false
 Type=Application
