@@ -31,7 +31,7 @@
 # |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
 # |  |  |  |  |
 # *  *  *  *  * user-name command to be executed
- 00 */2  *  *  *   /usr/local/bin/kiosk.sh
+ 00 */6  *  *  *   /usr/local/bin/kiosk.sh
  00  5   *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
  30 23   *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
  00  7   *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
