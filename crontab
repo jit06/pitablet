@@ -32,7 +32,7 @@
 # |  |  |  |  |
 # *  *  *  *  * user-name command to be executed
  00 */2  *  *  *   /usr/local/bin/kiosk.sh
- 00 5  *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
- 00 1  *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
- 30 6  *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
- 30 9  *  *  6,7 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
+ 00  5   *  *  6   /usr/local/bin/sync_photos.sh /mnt/photos /home/tablet/Pictures 70 45 6 12
+ 30 23   *  *  *   WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --off
+ 00  7   *  *  1,5 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
+ 30  8   *  *  6,7 WAYLAND_DISPLAY="wayland-0" wlr-randr --output HDMI-A-1 --on
